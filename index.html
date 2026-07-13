@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venzo Amphion</title>
+    <link rel="icon" href="assets/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=20260712-detail-subtitle-19-final" />
+  </head>
+  <body>
+    <header class="hero" id="inicio">
+      <nav class="site-nav" aria-label="Principal">
+        <a class="brand" href="#inicio" aria-label="Venzo Amphion">
+          <img src="assets/icons/icono-venzo-marca.svg" alt="Venzo" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#explorar">Características</a></li>
+          <li><a href="#caracteristicas">Tecnología</a></li>
+          <li><a href="#modelos">Modelos</a></li>
+          <li><a href="#accesorios">Accesorios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-stage">
+        <picture>
+          <source media="(max-width: 540px)" srcset="assets/mobile/imagen-hero-mobile.png" />
+          <img class="hero-bike" src="assets/images/hero/bicicleta-hiro.png" alt="Bicicleta Venzo Amphion negra" />
+        </picture>
+        <div class="hero-copy">
+          <p class="hero-kicker">Venzo Amphion</p>
+          <h1>
+            <span class="hero-title-mask"><span>Descubrí</span></span>
+            <span class="hero-title-mask"><span>tu camino</span></span>
+          </h1>
+          <p>Una mountain bike diseñada para<br />acompañarte desde el primer recorrido</p>
+          <a class="primary-button" href="#beneficios">Conocé más</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="benefits section-dark" id="beneficios" aria-labelledby="beneficios-title">
+        <div class="section-container">
+          <h2 class="sr-only" id="beneficios-title">Beneficios clave</h2>
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <span class="benefit-icon icon-resistencia" aria-hidden="true"></span>
+              <h3>Se adapta a tu ritmo</h3>
+              <p>Diseñada para seguir el ritmo<br />de tu vida en cada momento</p>
+            </article>
+            <article class="benefit-card">
+              <span class="benefit-icon icon-control" aria-hidden="true"></span>
+              <h3>Te conecta con nuevos lugares</h3>
+              <p>Cada salida es una oportunidad para<br />descubrir nuevos paisajes</p>
+            </article>
+            <article class="benefit-card">
+              <span class="benefit-icon icon-seguridad" aria-hidden="true"></span>
+              <h3>Te brinda seguridad</h3>
+              <p>Genera confianza y comodidad<br />en cada trayecto</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="designed-explore" id="explorar" aria-labelledby="designed-explore-title">
+        <div class="section-container designed-explore-grid">
+          <div class="designed-explore-image">
+            <img src="assets/images/imagen compuesta 3.png" alt="Ciclista recorriendo un camino con una bicicleta Venzo" />
+          </div>
+          <div class="designed-explore-copy">
+            <h2 id="designed-explore-title">Diseñada para explorar</h2>
+            <ul>
+              <li>El <strong>diseño anticompresión</strong> del asiento mejora el<br />apoyo y permite disfrutar recorridos más largos.</li>
+              <li>Las <strong>ruedas 29”</strong> superan obstáculos con mayor<br />facilidad y brindan una conducción más estable.</li>
+              <li>Las <strong>manijas Shimano</strong> permiten realizar cambios de<br />marcha de forma cómoda y manteniendo el control.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="exploration" aria-labelledby="exploration-title">
+        <div class="adventure-photo">
+          <picture>
+            <source media="(max-width: 540px)" srcset="assets/mobile/2x/imagen-recortada.png" />
+            <img src="assets/images/imagen para restaurar.png" alt="Ciclista recorriendo una ruta rodeada de bosque" />
+          </picture>
+        </div>
+        <div class="section-container adventure-container">
+          <div class="adventure-copy">
+            <h2 id="exploration-title"><span>La puerta de entrada a</span><br /><span>un mundo de posibilidades</span></h2>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="caracteristicas" aria-labelledby="features-title">
+        <div class="section-container features-new">
+          <div class="features-heading">
+            <h2 id="features-title">Tecnología que acompaña</h2>
+            <p>Conocé los componentes que te van a acompañar en cada trayecto</p>
+          </div>
+          <div class="features-bike-map">
+            <img src="assets/images/tecnologia-bicicleta.png" alt="Bicicleta Venzo Amphion negra" />
+            <span class="feature-bike-marker feature-bike-marker-frenos" data-feature-marker="frenos">1</span>
+            <span class="feature-bike-marker feature-bike-marker-pedales" data-feature-marker="pedales">2</span>
+            <span class="feature-bike-marker feature-bike-marker-llantas" data-feature-marker="llantas">3</span>
+            <div class="feature-card-stack">
+              <article class="feature-info-card" data-feature-card="frenos">
+                <span class="feature-number" aria-hidden="true">1</span>
+                <div>
+                  <h3>Frenos</h3>
+                  <p>Frenos a disco mecánicos que ofrecen<br />una frenada precisa y controlada.</p>
+                </div>
+              </article>
+              <article class="feature-info-card" data-feature-card="pedales">
+                <span class="feature-number" aria-hidden="true">2</span>
+                <div>
+                  <h3>Pedales</h3>
+                  <p>La superficie antideslizante brinda<br />mayor estabilidad y un apoyo firme.</p>
+                </div>
+              </article>
+              <article class="feature-info-card" data-feature-card="llantas">
+                <span class="feature-number" aria-hidden="true">3</span>
+                <div>
+                  <h3>Llantas</h3>
+                  <p>Aluminio de doble pared que aporta<br />mayor resistencia y durabilidad.</p>
+                </div>
+              </article>
+            </div>
+            <div class="feature-carousel-controls" aria-label="Controles de tecnología">
+              <button class="feature-carousel-button feature-carousel-button--prev" type="button" aria-label="Ver característica anterior">
+                <span aria-hidden="true">‹</span>
+              </button>
+              <button class="feature-carousel-button feature-carousel-button--next" type="button" aria-label="Ver siguiente característica">
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <div class="feature-carousel-dots" aria-hidden="true">
+              <span class="active"></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="detail speed-section" id="velocidades" aria-labelledby="speed-title">
+        <div class="section-container speed-container">
+          <div class="speed-visual">
+            <img src="assets/images/velocidades-27.png" alt="Detalle de transmisión y rueda trasera de bicicleta Venzo Amphion" />
+          </div>
+          <div class="speed-copy">
+            <h2 id="speed-title"><span>27</span> formas de avanzar</h2>
+            <p><span>27 velocidades que permiten encontrar el ritmo ideal en cada subida,</span><span>bajada o tramo plano, logrando un pedaleo más fluido</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="amphion-details" id="modelos" aria-labelledby="amphion-details-title">
+        <div class="section-container amphion-details-layout">
+          <h2 id="amphion-details-title">Conocé sus detalles</h2>
+          <p class="amphion-details-subtitle">Rendimiento, diseño y colores pensados para vos</p>
+          <div class="amphion-details-main">
+            <div class="amphion-details-colors" aria-label="Colores disponibles">
+              <button class="active" type="button" style="--dot-color: #787373" aria-label="Gris" data-bike-src="assets/redesign/details/bicicleta-detalles.png" data-bike-variant="gray"></button>
+              <button type="button" style="--dot-color: #e2211d" aria-label="Rojo" data-bike-src="assets/redesign/details/modelo-rojo.png" data-bike-variant="color"></button>
+              <button type="button" style="--dot-color: #ced505" aria-label="Amarillo" data-bike-src="assets/redesign/details/modelo-amarillo.png" data-bike-variant="color"></button>
+              <button type="button" style="--dot-color: #e62582" aria-label="Rosa" data-bike-src="assets/redesign/details/modelo-rosa-2.png" data-bike-variant="color"></button>
+            </div>
+            <div class="amphion-details-bike">
+              <img src="assets/redesign/details/bicicleta-detalles.png" alt="Bicicleta Venzo Amphion" data-color-bike />
+            </div>
+            <div class="amphion-details-cards">
+              <article><h3>Aluminio<br />6061</h3><p>Ligero y resistente a<br />la corrosión.</p></article>
+              <article><h3>Horquilla<br />100mm</h3><p>Absorbe impactos y<br />mejora el control.</p></article>
+              <article><h3>Cadena<br />KMC Z9</h3><p class="card-text-nowrap"><span>Cambios precisos y,</span><span>resistencia al desgaste.</span></p></article>
+              <article><h3>Cubiertas<br />29×2.25</h3><p>Buena tracción,<br />estabilidad y control.</p></article>
+            </div>
+            <div class="amphion-details-dots-mobile" aria-hidden="true">
+              <span class="active"></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="products section-dark" id="accesorios" aria-labelledby="products-title">
+        <div class="section-container">
+          <div class="products-heading">
+            <h2 id="products-title">Prepará tu próxima salida</h2>
+            <p>Elegí los accesorios que mejor se adapten a vos</p>
+          </div>
+          <div class="product-carousel">
+            <button class="product-carousel-button product-carousel-button--prev" type="button" aria-label="Ver accesorio anterior">
+              <span aria-hidden="true"></span>
+            </button>
+            <div class="product-grid product-grid-new">
+              <article class="product-card-new product-card-new--vax">
+                <div class="product-visual">
+                  <img src="assets/images/products/asiento-vax-nuevo.png" alt="Asiento VAX" />
+                </div>
+                <div class="product-card-head">
+                  <h3>Asiento VAX</h3>
+                  <p>Tecnología anticompresión</p>
+                  <div class="product-meta" aria-label="Características del producto">
+                    <span>250 x 137mm</span>
+                    <span>185gr</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card-new product-card-new--disc">
+                <div class="product-visual">
+                  <img src="assets/images/products/discos-kench-nuevo.png" alt="Discos Kench" />
+                </div>
+                <div class="product-card-head">
+                  <h3>Discos Kench</h3>
+                  <p>Control en todo momento</p>
+                  <div class="product-meta" aria-label="Características del producto">
+                    <span>Aluminio</span>
+                    <span>85gr</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card-new product-card-new--jax">
+                <div class="product-visual">
+                  <img src="assets/images/products/asiento-jax-nuevo.png" alt="Asiento JAX" />
+                </div>
+                <div class="product-card-head">
+                  <h3>Asiento JAX</h3>
+                  <p>Diseño ergonómico</p>
+                  <div class="product-meta" aria-label="Características del producto">
+                    <span>245×150mm</span>
+                    <span>310gr</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <button class="product-carousel-button product-carousel-button--next" type="button" aria-label="Ver siguiente accesorio">
+              <span aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer section-dark" id="contacto">
+      <div class="section-container footer-container">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="assets/icons/icono-venzo-marca.svg" alt="Venzo" />
+          </div>
+          <div class="social-links" aria-label="Redes sociales">
+            <span class="social-icon social-youtube" aria-label="YouTube">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M27.2 9.6c-.3-1.2-1.3-2.1-2.5-2.5C22.5 6.5 16 6.5 16 6.5s-6.5 0-8.7.6c-1.2.3-2.1 1.3-2.5 2.5-.6 2.2-.6 6.4-.6 6.4s0 4.2.6 6.4c.3 1.2 1.3 2.1 2.5 2.5 2.2.6 8.7.6 8.7.6s6.5 0 8.7-.6c1.2-.3 2.1-1.3 2.5-2.5.6-2.2.6-6.4.6-6.4s0-4.2-.6-6.4ZM13.6 20.2v-8.4l7.2 4.2-7.2 4.2Z" />
+              </svg>
+            </span>
+            <span class="social-icon social-instagram" aria-label="Instagram">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M21.6 5.2H10.4a5.2 5.2 0 0 0-5.2 5.2v11.2a5.2 5.2 0 0 0 5.2 5.2h11.2a5.2 5.2 0 0 0 5.2-5.2V10.4a5.2 5.2 0 0 0-5.2-5.2Zm3.4 16.4a3.4 3.4 0 0 1-3.4 3.4H10.4A3.4 3.4 0 0 1 7 21.6V10.4A3.4 3.4 0 0 1 10.4 7h11.2a3.4 3.4 0 0 1 3.4 3.4v11.2ZM16 10.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Zm0 9.2a3.7 3.7 0 1 1 0-7.4 3.7 3.7 0 0 1 0 7.4Zm6.9-9.4a1.3 1.3 0 1 1-2.6 0 1.3 1.3 0 0 1 2.6 0Z" />
+              </svg>
+            </span>
+            <span class="social-icon social-facebook" aria-label="Facebook">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M18.4 27V17.2h3.3l.5-3.8h-3.8V11c0-1.1.3-1.9 1.9-1.9h2V5.7c-.4-.1-1.6-.2-3-.2-3 0-5 1.8-5 5.1v2.8H11v3.8h3.3V27h4.1Z" />
+              </svg>
+            </span>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Links útiles">
+          <h2>Links útiles</h2>
+          <a href="#inicio">Inicio</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#explorar">Características</a>
+          <a href="#caracteristicas">Tecnología</a>
+          <a href="#modelos">Modelos</a>
+          <a href="#accesorios">Accesorios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="footer-contact">
+          <h2>Contacto</h2>
+          <span>Mail: contacto@venzo.com.ar</span>
+          <span>Tel: +54 (351) 493-6060</span>
+        </div>
+        <p class="footer-copy">© 2026 Venzo. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js?v=20260712-details-hover-reaction"></script>
+  </body>
+</html>
